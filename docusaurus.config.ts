@@ -200,6 +200,13 @@ const config: Config = {
           position: 'left',
           customProps: { showOn: 'portal' },
         },
+        // Tokenomics only on portal
+        {
+          to: '/tokenomics',
+          label: 'Tokenomics',
+          position: 'left',
+          customProps: { showOn: 'portal' },
+        },
         // GitHub link visible on all sub-sites
         {
           href: 'https://github.com/layer-3/docs',
@@ -271,6 +278,10 @@ const config: Config = {
             {
               label: 'Whitepaper',
               to: '/whitepaper',
+            },
+            {
+              label: 'Tokenomics',
+              to: '/tokenomics',
             },
           ],
         },
